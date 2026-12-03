@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6/Ktktkte/make-fun-warning-label-humans-20261202/rank.svg)](https://make.fun/bounty/u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6)
 [![reward](https://make.fun/badge/u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6/Ktktkte/make-fun-warning-label-humans-20261202/reward.svg)](https://make.fun/bounty/u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6)
 
-A one-line warning label for the box of a human being: it says "I'm fine" while visibly overheating — do not believe the display.
+A one-line warning label for the box of a human being: confidence included as a free trial — it expires the moment anyone is watching.
 
 ## Run it
 
